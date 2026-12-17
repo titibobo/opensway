@@ -40,8 +40,16 @@ Le **simulateur** permet de préparer un TP ou de découvrir le logiciel sans pl
   `mean`, `sd`, en option `eyes`, `surface`, `n`, `source`) ; cases orange / rouge au-delà de deux
   seuils de |z| (1,96 et 3 par défaut), z et référence en infobulle. Aucune norme n'est fournie.
 - **Fenêtre de progression** pendant les traitements longs (dossiers, sujets, exports, rapports).
-- **Comparaison** (fenêtre séparée) : 2 à 6 essais ou moyennes, statokinésigrammes superposés,
-  diagramme d'un descripteur, tableau avec écart et rapport au premier élément.
+- **Comparaison** (fenêtre séparée, deux onglets) :
+  - *Avant / après* : plan Groupe × Temps (dossiers `COH_PRE`, `CTRL_POST`…). Fiabilité sur les
+    essais « avant » de tous les sujets (CCI(2,1) et (2,k) de Shrout & Fleiss, SEM = ET intra-sujet
+    poolée, MDC95 = 1,96 · SEM · √(1/k_avant + 1/k_après)) ; graphique des essais successifs
+    (effet d'apprentissage) et des changements individuels face à la zone d'erreur (± MDC95) ;
+    tableau par sujet (verdict au-delà / dans l'erreur) ou pour tous les descripteurs (triable,
+    un clic trace le descripteur) ; export Excel *Reliability / Changes / Settings*.
+    Le MDC ne reflète que la variabilité d'un essai à l'autre dans la séance.
+  - *Éléments* : 2 à 6 essais ou moyennes cochés d'un clic (le premier = référence A), filtre,
+    statokinésigrammes superposés, diagramme d'un descripteur, écarts à A (absolu et %), tri.
 - **Dossiers mémorisés** d'une session à l'autre (enregistrement, import, export, rapports).
 - **Interface en français**, anglais au choix (onglet Réglages, relance immédiate).
 - Lit aussi les anciens fichiers **BrainBLoX** (axe AP redressé comme dans la v2.3).
